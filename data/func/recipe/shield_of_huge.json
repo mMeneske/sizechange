@@ -1,0 +1,52 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NDN",
+    "DSD",
+    "NDN"
+  ],
+  "key": {
+    "N": [
+      "minecraft:netherite_scrap"
+    ],
+    "D": [
+      "minecraft:diamond_block"
+    ],
+    "S": [
+      "minecraft:shield"
+    ]
+  },
+  "result": {
+    "id": "minecraft:shield",
+    "components": {
+        "custom_name":[{"text":"Shield of Huge","italic":false}],
+        "lore":[[{"text":"Makes you 4 times bigger, and some stupid magic leak made the shield Unbreakable!","italic":false}]],
+        "item_name":[{"text":"minecraft:totem_of_huge","italic":false}],
+        "rarity":"epic",
+        "attribute_modifiers":[
+            {"type":"scale","amount":3,"operation":"add_multiplied_total","id":"1772920085423"},
+            {"type":"armor_toughness","amount":3,"operation":"add_multiplied_base","id":"1772920085424"},
+            {"type":"max_health","amount":3,"operation":"add_multiplied_base","id":"1772920085425"},
+            {"type":"block_interaction_range","amount":3,"operation":"add_multiplied_base","id":"1772920085426"},
+            {"type":"entity_interaction_range","amount":3,"operation":"add_multiplied_base","id":"1772920085427"},
+            {"type":"armor","amount":3,"operation":"add_multiplied_base","id":"1772920085428"},
+            {"type":"safe_fall_distance","amount":3,"operation":"add_multiplied_base","id":"1772920085429"},
+            {"type":"step_height","amount":3,"operation":"add_multiplied_base","id":"1772920085430"},
+            {"type":"movement_speed","amount":3,"operation":"add_multiplied_base","id":"1772920085431"},
+            {"type":"jump_strength","amount":3,"operation":"add_multiplied_base","id":"1772920085432"},
+            {"type":"attack_damage","amount":3,"operation":"add_multiplied_base","id":"1772920085433"},
+            {"type":"attack_speed","amount":-0.75,"operation":"add_multiplied_base","id":"1772920085434"},
+            {"type":"fall_damage_multiplier","amount":3,"operation":"add_multiplied_base","id":"1772920085435"},
+            {"type":"explosion_knockback_resistance","amount":3,"operation":"add_multiplied_base","id":"1772920085436"},
+            {"type":"attack_knockback","amount":3,"operation":"add_multiplied_base","id":"1772920085437"},
+            {"type":"burning_time","amount":3,"operation":"add_multiplied_base","id":"1772920085438"},
+            {"type":"block_break_speed","amount":-0.99,"operation":"add_multiplied_base","id":"1772990813676"}
+          ],
+        "unbreakable" : {},
+        "enchantments": {"vanishing_curse":1},
+        "tooltip_display":{"hidden_components":["attribute_modifiers"]}
+    },
+    "count": 1
+  }
+}
